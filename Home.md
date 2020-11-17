@@ -14,8 +14,13 @@ Welcome to the auto_test wiki!
 * 元素的操作方法
 
 ## 测试用例
-*import unnittest
-*test_xxxx 测试用例
+* *import unnittest
+* *test_xxxx 测试用例
+
+## 数据驱动 ddt 
+* *from ddt import ddt,data
+* @ddt
+* @data(value)
 
 
  
